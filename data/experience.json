@@ -1,12 +1,14 @@
 [
   {
-    "role": "Data Collection Operator - AI Robotics",
+    "role": "Shift Lead, Data Collection Operations - AI Robotics",
     "org": "RoboForce",
     "dates": "Jun 2026 - Present",
     "location": "Milpitas, CA",
     "summary": [
-      "Supported the development of Physical AI by operating robotic systems and executing structured data collection workflows. ",
-      "Performed testing, monitored equipment performance, documented observations, and collaborated with engineering teams to generate high-quality datasets used to improve robotic capabilities in real-world environments."
+      "Lead a data collection team supporting Physical AI / VLA programs. Grew and trained the night shift from 4 to 9 operators, and work with AI and robotics engineers to test new teleoperation systems (VR, GELLO) and improve SOPs.",
+      "Led the field team for a 4-week outdoor data collection program at a solar-farm test site, coordinating 7 operators and 1-2 technicians across 3 robots. The team delivered about 3.7x the original session target as the program was extended to meet new per-robot requests.",
+      "Supported the move from data collection to model evaluation and demo readiness. Ran structured eval runs for engineers working on docking, torquing and motion planning, and helped prepare a successful 3-robot live demo for invited solar-industry customers.",
+      "Maintain robot fleet readiness by troubleshooting field hardware and software issues, managing site logistics and weather contingencies, and sending daily KPI reports to leadership."
     ]
   },
   {
